@@ -1,0 +1,10 @@
+# NEVER push raw exports or temp data
+export/
+*.tar.gz
+*.sql
+
+# Only allow encrypted logical backups
+!n8n_logical_backup.tar.gz.enc
+
+# Logs
+*.log
